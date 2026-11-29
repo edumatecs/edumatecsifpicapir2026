@@ -29,6 +29,8 @@ function ShirtOrderModal({
 
     const [copiedPix, setCopiedPix] = useState(false)
 
+    const PEDIDOS_ENCERRADOS = true
+
     const formatPhone = (value: string): string => {
         const numbers = value.replace(/\D/g, '').slice(0, 11)
 
@@ -105,6 +107,49 @@ function ShirtOrderModal({
 
     if (!isOpen) {
         return null
+    }
+
+    if (PEDIDOS_ENCERRADOS) {
+        return (
+            <div
+                className="shirt-order-modal"
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="shirt-order-modal-title"
+            >
+                <div className="shirt-order-modal-content">
+                    <button
+                        type="button"
+                        className="shirt-order-modal-close"
+                        onClick={onClose}
+                        aria-label="Fechar"
+                    >
+                        &times;
+                    </button>
+
+                    <h2 id="shirt-order-modal-title">
+                        Pedido de Camisa
+                    </h2>
+
+                    <div className="shirt-order-success">
+                        <h3>Pedidos encerrados!</h3>
+
+                        <p>
+                            As camisas do EDUMATEC's estão esgotadas.
+                            Não estamos aceitando novos pedidos.
+                        </p>
+
+                        <button
+                            type="button"
+                            className="btn"
+                            onClick={onClose}
+                        >
+                            Fechar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        )
     }
 
     if (isSuccess) {
