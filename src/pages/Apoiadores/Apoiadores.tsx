@@ -12,6 +12,7 @@ import bomboniereDoceSabor from '../../assets/images/apoiadores/bomboniere-doce-
 import estampariaSuaIdeiaConfeccoes from '../../assets/images/apoiadores/estamparia-a-sua-ideia-e-confeccoes.webp'
 import realPapelaria from '../../assets/images/apoiadores/real-papelaria.webp'
 import lumiart from '../../assets/images/apoiadores/lumiart.webp'
+import diskInformatica from '../../assets/images/apoiadores/disk-informatica.webp'
 
 // lumiart
 
@@ -63,6 +64,10 @@ const apoiadores = [
   {
     nome: 'Lumi\'art',
     imagem: lumiart,
+  },
+  {
+    nome: 'Disk Informática',
+    imagem: diskInformatica,
   },
 ]
 
