@@ -2,37 +2,37 @@ import type { ScheduleDay } from '../domain/schedule'
 
 export const schedule: ScheduleDay[] = [
   {
-    date: '2026-12-09',
-    label: '09 de Dezembro (Quarta-feira - Abertura)',
+    date: '2027-03-09',
+    label: '09 de Março (Terça-feira - Abertura)',
     items: [
       {
-        id: '2026-12-09-credenciamento',
-        date: '2026-12-09',
+        id: '2027-03-09-credenciamento',
+        date: '2027-03-09',
         time: '17h00',
         title: 'Credenciamento',
       },
       {
-        id: '2026-12-09-jantar',
-        date: '2026-12-09',
+        id: '2027-03-09-jantar',
+        date: '2027-03-09',
         time: '18h00',
         title: 'Jantar',
       },
       {
-        id: '2026-12-09-acolhida',
-        date: '2026-12-09',
+        id: '2027-03-09-acolhida',
+        date: '2027-03-09',
         time: '18h30',
         title: 'Acolhida - Aperitivo Cultural',
         description: 'Dj. Lipy',
       },
       {
-        id: '2026-12-09-dispositivo-honra',
-        date: '2026-12-09',
+        id: '2027-03-09-dispositivo-honra',
+        date: '2027-03-09',
         time: '19h30',
         title: 'Dispositivo de Honra',
       },
       {
-        id: '2026-12-09-palestra-abertura',
-        date: '2026-12-09',
+        id: '2027-03-09-palestra-abertura',
+        date: '2027-03-09',
         time: '20h00',
         activities: [
           {
@@ -41,14 +41,14 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-09-lancamento-livro',
-        date: '2026-12-09',
+        id: '2027-03-09-lancamento-livro',
+        date: '2027-03-09',
         time: '21h00',
         title: 'Lançamento de Livro',
       },
       {
-        id: '2026-12-09-confraternizacao',
-        date: '2026-12-09',
+        id: '2027-03-09-confraternizacao',
+        date: '2027-03-09',
         time: '21h20',
         title: 'Confraternização',
         description: 'Dj. Lipy',
@@ -57,19 +57,19 @@ export const schedule: ScheduleDay[] = [
   },
 
   {
-    date: '2026-12-10',
-    label: '10 de dezembro (Quinta-feira)',
+    date: '2027-03-10',
+    label: '10 de Março (Quarta-feira)',
     items: [
       {
-        id: '2026-12-10-manha',
-        date: '2026-12-10',
+        id: '2027-03-10-manha',
+        date: '2027-03-10',
         time: 'Manhã',
         title: 'Livre',
         description: 'Sugestões no Guia Turístico de Piripiri',
       },
       {
-        id: '2026-12-10-oficinas-1-2-3',
-        date: '2026-12-10',
+        id: '2027-03-10-oficinas-1-2-3',
+        date: '2027-03-10',
         time: '14h00 às 16h00',
         activities: [
           {
@@ -87,8 +87,8 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-10-oficinas-4-5-6',
-        date: '2026-12-10',
+        id: '2027-03-10-oficinas-4-5-6',
+        date: '2027-03-10',
         time: '16h00 às 18h00',
         activities: [
           {
@@ -106,8 +106,8 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-10-oficinas-7-8-9',
-        date: '2026-12-10',
+        id: '2027-03-10-oficinas-7-8-9',
+        date: '2027-03-10',
         time: '18h00 às 20h00',
         activities: [
           {
@@ -125,8 +125,8 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-10-minicursos-1-2-3-4',
-        date: '2026-12-10',
+        id: '2027-03-10-minicursos-1-2-3-4',
+        date: '2027-03-10',
         time: '20h00 às 22h00',
         activities: [
           {
@@ -151,19 +151,19 @@ export const schedule: ScheduleDay[] = [
   },
 
   {
-    date: '2026-12-11',
-    label: '11 de dezembro (Sexta-feira)',
+    date: '2027-03-11',
+    label: '11 de Março (Quinta-feira)',
     items: [
       {
-        id: '2026-12-11-circuito-matematico',
-        date: '2026-12-11',
+        id: '2027-03-11-circuito-matematico',
+        date: '2027-03-11',
         time: '09h00 às 12h00',
         title: 'Espaço Recreativo: Circuito Matemático!',
         description: 'Pibidianos e GTs',
       },
       {
-        id: '2026-12-11-palestra-encerramento',
-        date: '2026-12-11',
+        id: '2027-03-11-palestra-encerramento',
+        date: '2027-03-11',
         time: '13h30 às 15h00',
         activities: [
           {
@@ -172,8 +172,8 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-11-roda-conversa',
-        date: '2026-12-11',
+        id: '2027-03-11-roda-conversa',
+        date: '2027-03-11',
         time: '15h00 às 17h00',
         activities: [
           {
@@ -182,8 +182,8 @@ export const schedule: ScheduleDay[] = [
         ],
       },
       {
-        id: '2026-12-11-encerramento',
-        date: '2026-12-11',
+        id: '2027-03-11-encerramento',
+        date: '2027-03-11',
         time: '17h00',
         title: 'Encerramento',
       },
