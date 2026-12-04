@@ -27,7 +27,7 @@ function Programacao() {
   return (
     <main>
       <section className="programacao">
-        <h2>Programação Geral (09 a 11 de Dezembro de 2026)</h2>
+        <h2>Programação Geral (09 a 11 de Março de 2027)</h2>
 
         {schedule.map((day) => (
           <div className="cronograma-dia" key={day.date}>
