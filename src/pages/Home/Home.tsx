@@ -36,7 +36,7 @@ function Home() {
           <div className="hero-logo-col">
             <img
               src={logo2026}
-              alt="Logo EDUMATEC'S 2026"
+              alt="Logo EDUMATEC'S 2027"
             />
           </div>
 
