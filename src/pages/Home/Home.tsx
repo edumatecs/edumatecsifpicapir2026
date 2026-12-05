@@ -8,7 +8,7 @@ import ShirtOrderModal from '../../components/ShirtOrderModal/ShirtOrderModal'
 import DeliveryCarousel from '../../components/DeliveryCarousel/DeliveryCarousel'
 import RegistrationModal from '../../components/RegistrationModal/RegistrationModal'
 
-import logo2026 from '../../assets/images/logos/logo-2026.webp'
+import logo2027 from '../../assets/images/logos/logo-2027.webp'
 import kit from '../../assets/images/outros/kit.webp'
 import camisa from '../../assets/images/outros/camisa.webp'
 import certificado from '../../assets/images/outros/certificado.webp'
@@ -35,13 +35,13 @@ function Home() {
         <div className="hero-grid">
           <div className="hero-logo-col">
             <img
-              src={logo2026}
+              src={logo2027}
               alt="Logo EDUMATEC'S 2027"
             />
           </div>
 
           <div className="hero-text-col">
-            <h1>EDUMATEC'S 2026</h1>
+            <h1>EDUMATEC'S 2027</h1>
 
             <p>
               Mais do que um Encontro, o <strong>EDUMATEC's</strong> é um
