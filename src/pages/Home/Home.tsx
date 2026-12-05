@@ -125,7 +125,7 @@ function Home() {
             <h2>Submissão de Trabalhos</h2>
 
             <p>
-              Estão abertas as submissões de trabalhos para o EDUMATEC'S 2026.
+              Estão abertas as submissões de trabalhos para o EDUMATEC'S 2027.
               Consulte o edital e confira os modelos oficiais antes de enviar seu
               trabalho.
             </p>
@@ -134,25 +134,37 @@ function Home() {
               <h3>Cronograma</h3>
 
               <p>
-                <strong>Início das submissões:</strong> 02/10/2026
+                <strong>Reabertura das submissões:</strong>{' '}
+                07/12/2026 a 15/02/2027
               </p>
 
               <p>
-                <strong>Fim das submissões:</strong> 20/11/2026
+                <strong>Encerramento das submissões:</strong>{' '}
+                15/02/2027
               </p>
 
               <p>
-                <strong>Avaliação dos trabalhos:</strong> 14/11 a 30/11/2026
+                <strong>Avaliação das produções:</strong>{' '}
+                08/02/2027 a 20/02/2027
               </p>
 
               <p>
-                <strong>Reavaliação:</strong> 23/11 a 29/11/2026
+                <strong>Reavaliação das produções:</strong>{' '}
+                20/02/2027 a 25/02/2027
               </p>
 
               <p>
-                <strong>Lista de trabalhos aprovados e local de apresentação:</strong>{' '}
-                04/12/2026
+                <strong>Divulgação dos trabalhos aprovados:</strong>{' '}
+                28/02/2027
               </p>
+
+              <div className="observacao-cronograma">
+                <p>
+                  <strong>Observação:</strong> A avaliação das produções
+                  ocorrerá concomitantemente ao período final de
+                  submissões, entre 08 e 15 de fevereiro de 2027.
+                </p>
+              </div>
             </div>
 
             <div className="submissao-botoes">
